@@ -1,0 +1,21 @@
+name: "史实订正 / Historical correction"
+description: "事件与日期 / Event and date"
+body:
+  - type: textarea
+    id: field0
+    attributes:
+      label: "事件与日期 / Event and date"
+    validations:
+      required: true
+  - type: textarea
+    id: field1
+    attributes:
+      label: "来源或依据 / Sources or rationale"
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: "疑点和建议 / Limitations and proposal"
+    validations:
+      required: true
