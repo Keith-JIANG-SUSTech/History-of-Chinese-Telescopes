@@ -1,5 +1,11 @@
 # 中国望远镜往事 · History of Chinese Telescopes
 
+## P0 · 优先认领 / Top priorities
+
+- [L02 · Cloudy Nights 中国制造史线索 | Trace Chinese manufacturing on Cloudy Nights](tasks/L02.md)
+- [L07 · 牧夫等中文社区早期记录 | Recover early Chinese astronomy forum evidence](tasks/L07.md)
+- [M01 · 中国望远镜制造业如何获得自主设计能力？ | How did Chinese telescope makers acquire design capabilities?](tasks/M01.md)
+
 [中文](#zh) · [English](#en) · [任务看板 / Open issues](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues)
 
 <a id="zh"></a>
@@ -15,7 +21,7 @@
 2. 记录原始链接、发布日期、页码或图号、能支持的具体事实及仍存疑点。无法访问原文时标记为待核。
 3. 在 Issue 回复结果，或从自己的分支提交 Pull Request，注明关联编号。由维护者复核后关闭任务。
 
-| 方向 | 第一批可独立调查的工作 |
+| 方向 | 其他进行中的工作 |
 | --- | --- |
 | 产品史 | 查找 Orion 80ED 同期目录，区分首次见刊与正式上市 |
 | 产业关系 | 对照天虎与海外品牌目录，区分规格相近、同平台和明确代工 |
