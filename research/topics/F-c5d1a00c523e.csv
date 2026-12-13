@@ -1,0 +1,9 @@
+牌号,厂商,nd,Vd,nF−nC,PgF,目录/温度条件,均匀性,证据,URL
+S-FPL51,OHARA,1.497,81.54,0.006095,约0.538（按目录五位折射率估）,目录；炉次未知,,A,https://oharacorp.com/glass/s-fpl51/
+S-FPL53,OHARA,1.43875,94.93,0.004622,0.534,24-01；α14.5ppm/K（−30~70°C）,,A,https://oharacorp.com/wp-content/uploads/datasheets/esfpl53.pdf
+S-FPL55,OHARA,1.43875,94.66,0.004635,0.534,25-04；α14.1ppm/K（−30~70°C）,,A,https://oharacorp.com/wp-content/uploads/2025/04/esfpl55.pdf
+FCD1,HOYA,约1.497,约81.6,,,497-816代码解读；非详细数据,,A代码,https://www.hoya-opticalworld.com/english/products/crossreference.html
+FCD100,HOYA,约1.437,约95.1,,,437-951代码解读；非详细数据,,A代码,https://www.hoya-opticalworld.com/english/products/crossreference.html
+H-FK61,CDGM,1.497,81.61,0.00609,,在线目录,,A,https://www.cdgmgd.com/database/toWebDatabase.htm?k=Products_Data&url=database
+OK-4,LZOS,,,,,原厂表未取得,,L,https://www.acuitik.com/en/materials/ok4lzos.html
+CaF2,萤石晶体,约1.43（589nm）,,,,"Malitson 1963,24°C；非具体批次",,B,https://refractiveindex.info/?book=CaF2&page=Malitson&shelf=main

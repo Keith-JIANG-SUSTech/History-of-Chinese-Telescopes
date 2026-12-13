@@ -1,5 +1,7 @@
 # 资料导航 · Research guide
 
+[第一次来？先看成果总目录 / Start here](library.md)
+
 [项目总览 / Overview](overview.md) · [项目沿革 / Project timeline](project-timeline.md) · [协作 / Contributing](../CONTRIBUTING.md)
 
 | 想查什么 / Question | 从哪里开始 / Records | 边界 / Limits |

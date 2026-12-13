@@ -1,0 +1,12 @@
+事件ID,型号,日期,症状/背景,处理,证实程度,URL
+D-Q1,TS150/1000,2016报告,到货波前0.886红光,对准后0.910；最佳焦点0.971（模式有别）,A；操作部件不详,https://airylab.com/contenu/mesures/astro/rapport%202016-40002-a.pdf
+D-Q2,Lunt152,2015-12-04,库存质量问题,安排送德国APM质检,A公告；不等于召回/良率,https://www.cloudynights.com/forums/topic/520445-new-lunt-engineering-quality-control-introduced/
+D-Q3,天虎70SA,2016-08-04,星点欠佳,旧底稿记厂方称校正待寄回,C；无复测/运输责任未证,https://bbs.imufu.cn/thread-379932-1-1.html
+D-Q4,Askar185,,欠校正/球差色差,无已证实处理,B玩家判断,https://www.cloudynights.com/forums/topic/908975-askar-185mm-f7-first-impression-including-dpac-results/page/18/
+D-Q5,Askar185,2025-02-25（旧稿）,退货,全额退款安排,C；与Q4未证同镜,https://www.cloudynights.com/forums/topic/908975-askar-185mm-f7-first-impression-including-dpac-results/page/25/
+D-Q6,SW150ED第二样品,2023-05-14,星测严重像散；镜座错扣造成倾斜（作者检查）,正确重装后像散消失；热平衡后彗差减弱,B；同一件维修前后作者记录；不明错扣由谁造成,https://www.cloudynights.com/forums/topic/875910-dpac-test-sw150ed-sample-no2/
+D-Q7,Orion100ED,2022-09-02,镜间凝结；调焦管松动、偏心,干燥剂处理；调整/垫片校准；复测,B；二手镜；不能认定出厂缺陷,https://www.cloudynights.com/forums/topic/839507-dpac-test-orion-100ed-doublet/
+D-Q8,SW150ED第一样品,2023-05-05,目镜接口夹持引起激光光轴偏移约3–4 mm,不同固定方式重测；作者指出接口局限,B；非负载挠度实测,https://www.cloudynights.com/forums/topic/874851-dpac-test-sw150ed/
+D-Q9,Askar185,2025-02-25,镜主Villa_il_Gioiello退货；经销商称表现位于承诺区间低端,镜主报告获全额退款,#622 原作者检索正文；经销商完整报告和SN未得,https://www.cloudynights.com/forums/topic/908975-askar-185mm-f7-first-impression-including-dpac-results/page/25/
+D-Q-v3-1,Tele Vue NP101is,2021-04-06,5轮往返累计定位偏差0.38mm,讨论微调轴摩擦、丢步；未证实单一根因,B原帖实测；非运输或厂方维修,https://www.cloudynights.com/forums/topic/764960-focuser-position-drift-or-________/
+D-Q-v3-2,Borg125SD,2019-06-18,原FeatherTouch组合承载更重成像附件出现滑移,更换3英寸Optec TCF-Si,B镜主记录；未给旧座精确负载,https://www.cloudynights.com/forums/topic/665283-deep-dive-temperature-compensation-for-focusing/
