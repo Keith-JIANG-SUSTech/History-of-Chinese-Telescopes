@@ -1,0 +1,5 @@
+牌号,ng 435.835nm,nF 486.13nm,nd 587.56nm,nC 656.27nm,Vd计算,nF−nC,PgF,方法及温度,URL
+FCD1,1.50450907,1.50122765,1.49699728,1.49513754,81.6072,0.00609012,0.538811,HOYA Zemax 2017目录公开转录，293 K色散式,https://refractiveindex.info/?shelf=specs&book=HOYA-optical&page=FCD1
+FCD100,1.44263713,1.44018522,1.4370006,1.43559001,95.099,0.00459522,0.533578,HOYA Zemax 2017目录公开转录，293 K色散式,https://refractiveindex.info/?shelf=specs&book=HOYA-optical&page=FCD100
+CaF2,1.4394851,1.43702516,1.43384932,1.43245806,94.9944,0.0045671,0.538621,Malitson 1963 Sellmeier拟合，24°C,https://refractiveindex.info/?shelf=main&book=CaF2&page=Malitson
+OK-4,1.45331,1.45071,1.44734,1.44585,92.0453,0.00486,0.534979,LZOS目录第三方转录，谱线取表中近似波长；精度限五位,https://www.acuitik.com/en/materials/ok4lzos.html

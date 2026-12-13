@@ -1,0 +1,24 @@
+键,原键,作者,文献,日期,定位,网址,证据类型,使用边界
+D111,A/N40、T07-C001、W11/增算,OHARA,Optical Glass Pocket Catalog,2023-05,PDF第26、30页，印刷第24、28页，S-FPL与S-BSM表,https://oharacorp.com/wp-content/uploads/2023/06/ohara-pocket-catalog-2023-05.pdf#page=26,原厂目录及编辑复算,本轮查原件。以真实常数作近轴算例，非量产处方
+D112,A/N41,成都光明光电,H-FK61 玻璃数据表,版次未定,第1页，见A《05_玻璃与光学数据》,https://www.cdgmgd.com/webapp/pdf/H-FK61.pdf,原厂表，沿用A核读,牌号标称，不代替炉次数据
+D113,D/50,Telescope Optics,Designing doublet achromat,未标年,双片近轴条件，参原页26、29,https://telescope-optics.net/designing_doublet_achromat.htm,技术资料及推导,忽略厚度和空气隙，算例重新求解
+D114,D/51,Telescope Optics,Secondary spectrum and spherochromatism,未标年,二级光谱与球差色差，参原页30、32,https://www.telescope-optics.net/secondary_spectrum_spherochromatism.htm,光学原理,几何近轴焦移不能代替全口径成像
+D121,D/58、T07-C020,AiryLab，FJ,2010-44001 · Sky Watcher A01501200,2010-10-28,第1、4、6、9、12页，焦移见1.4.1,https://airylab.com/contenu/mesures/astro/rapport%202010-44001.pdf,实验室报告，核原件,22 ℃，序号空，单支。原图受复制限制
+D122,D/60、T07-C022,AiryLab，FJ,2012-03001 · Skywatcher 150APO Esprit,2012-01-10,第1、4、7、10至12、15至17页，焦移见2.4.1,https://airylab.com/contenu/mesures/astro/rapport%202012-03001.pdf,实验室报告，核原件,26 ℃，11-1-4，裸镜与加校正镜分列。原件标私有
+D123,D/59、T07-C021,AiryLab，FJ,2014-20003 · Skywatcher 80/600 Doublet ED,2014-05-13,第1、4、5、8、11、14页，焦移见2.4.1,https://airylab.com/contenu/mesures/astro/rapport%202014-20003.pdf,实验室报告，核原件,22 ℃，序号隐去，逐色最佳焦点并非同一焦面。原件标私有
+D124,D/61、T07-C023,AiryLab，FJ,2016-40002 · TS 150/1000 Triplet Apochromat,2016年编号,第1、5至7、10、13、17页，焦移见3.6.1,https://airylab.com/contenu/mesures/astro/rapport%202016-40002-a.pdf,实验室报告，核原件兼用D03a,23 ℃，序号隐去。日期误印27/09/20165。图表内PV/RMS沿用D，校正部件不详。原件标私有
+D125,D/57、W12/复查,Frédéric Jabet，AiryLab,Astronomy test reports,页面标2011、2025更新,Note regarding best focus results 及 Skywatcher 目录,https://airylab.com/astronomy-test-reports/,实验室方法说明,本轮查网站。单色原波前与最佳焦点分列，几何圆另据相似三角形
+D126,D/102、T07-C007,Sky-Watcher,Esprit 150ED Manual V2,V2，未定年,印刷第14页，PDF第15页,https://astronomics.com/cdn/shop/files/Esprit_150ED_manual_V2.pdf?v=18080916501684107484,原厂手册，核原件,平场与减焦附件分列，区域配置有别
+D131,D/D25,Jeff B,DPAC Test – SW150ED Sample No.2,2023-05-14,第1帖及同帖续述,https://www.cloudynights.com/forums/topic/875910-dpac-test-sw150ed-sample-no2/,玩家记录，本轮复查,二手单支，装配环节责任不详
+D132,D/D24,Jeff B,DPAC Test – SW150ED,2023-05-05,首帖及第3帖激光夹持检查,https://www.cloudynights.com/forums/topic/874851-dpac-test-sw150ed/,玩家记录，本轮复查,独立于第二支，激光落点不代表横向挠度
+D133,D/R61、W13/复查,SCHOTT,TIE-41 · Large Optical Glass Blanks,原厂技术资料,PDF第3页图4、第10至11页,https://media.schott.com/api/public/content/982f584171b541b189c3976f897e005a?v=81f700a1#page=3,原厂技术说明及编辑计算,确认退火及析晶约束。几何放大假定同形，非特定工厂成本
+D134,D/D38,Edmund Optics,How an EO Imaging Lens is Made,未标年,镜片加工、镀膜、组装和检验,https://www.edmundoptics.com.sg/knowledge-center/video/eo-corporate-videos/how-an-eo-imaging-lens-is-made,通用工艺介绍,沿用D，不套作中国厂实际流程
+D135,D/106,Sky Rover Optics,Coming soon! Sky Rover 180APO PRO Telescope,2023-12-15,Brief Introduction,https://skyroveroptics.com/blogs/blog/coming-soon-sky-rover-180apo-pro-astronomical-telescope,厂家公告，本轮复查,工序自述，无工时及良率
+D136,D/12、T07-C017,OHARA,S-FPL53 单页表,24-01版,第1页，−30 至 70 ℃线膨胀系数,https://oharacorp.com/wp-content/uploads/2025/04/esfpl53.pdf,目录及计算示例,玻璃参数与假设铝环，无实际镜座约束
+D137,D/D47,airscottdenning、jhayes_tucson,Deep Dive · Temperature Compensation for Focusing,2019-06-18至19,第1、9帖，首帖 Results,https://www.cloudynights.com/forums/topic/665283-deep-dive-temperature-compensation-for-focusing/,玩家跨季记录及讨论,本轮复查首帖，Borg 125 SD数据不外推
+D138,D/73、W13/补查,Astronomics,Astro-Tech AT130 EDT f/7 ED Triplet OTA,页面未定年,FAQ，reducer、M92、2023 onward,https://astronomics.com/collections/ota/products/astro-tech-at130-edt-f-7-ed-triplet-ota,经销商兼品牌方，本轮复查,2023起为该页的版次口径
+D141,W14/增01,Telescope Optics,Strehl ratio,未标年,式56，参D专题稿第四节,https://telescope-optics.net/Strehl.htm,技术资料及编辑计算,小像差近似，0.95算例假设532纳米
+D142,D/D19，见03c的D72-01,dec12252、Maciej,Getting my feet wet with DPAC testing and AOS analysis,2023-04-06,第1帖，两次AOS估计,https://www.cloudynights.com/forums/topic/870904-getting-my-feet-wet-with-dpac-testing-and-aos-analysis/,原帖，本轮复查,同图重算，非直接干涉测量
+D143,A/N34,天虎,70 Super Astrograph v4 超级摄星镜,2021-01-10，01-18编辑,首帖第8项与报告配发说明,https://bbs.imufu.cn/thread-800699-1-1.html,原厂发布，本轮复查,限本系列出厂状态，未指定颜色
+D144,A/N35、N36,天虎,取消随镜激光干涉测试报告通知,2023-02-20,牧夫厂方专版，参A/10,https://bbs.imufu.cn/thread-818014-1-1.html,前轮公告核读,盖章附件未重核，不推定停止质检
+D145,A/99,Sky-Watcher USA,Evostar 150ED is now available,2018-11,11月12日价格回复，参原页54,https://www.cloudynights.com/forums/topic/639369-evostar-150ed-is-now-available/,同期品牌报价，检索摘要复核,三档价格仅供转入第15章，非成交价

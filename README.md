@@ -1,5 +1,7 @@
 # 中国望远镜往事 · History of Chinese Telescopes
 
+[研究全文与使用条件 / Research library and terms](research/README.md) · [接手指南 / Recovery](AGENTS.md)
+
 [中文](#zh) · [English](#en) · [任务看板 / Open issues](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues)
 
 <a id="zh"></a>

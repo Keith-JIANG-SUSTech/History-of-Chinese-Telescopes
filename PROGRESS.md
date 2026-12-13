@@ -1,5 +1,11 @@
 # 续作记录 · Progress
 
+2026-12-13 · [接手审计 / Recovery audit](AGENTS.md)
+
+复算 1,479 项 SHA-256，核对 6,712 个来源位置。新增[研究目录](research/README.md)、719 份原包阅读版、19 章文字层和审校明细。未改第二稿结论。下一步按 #1–3 核证，补齐图证授权与产业史合稿。
+
+Verified 1,479 hashes and mapped 6,712 occurrences. Added 719 reading copies, 19 draft extracts and the review register. No scientific edits applied. Continue issues #1–3, image clearance and industry synthesis.
+
 2026-12-13 · ARCHIVE-01
 
 已完成来源去重校验、两份专项问题表与第二稿的定位匹配。正进行来源键整理和双语导航。S00 v1.0 与第二稿为基线，S-A 待验收，S-B、S-D 待独立复核，S-C 成果待定位。第三稿未启动。图片授权与外部原件逐条复核仍待完成。
