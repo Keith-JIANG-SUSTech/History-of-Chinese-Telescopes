@@ -1,4 +1,12 @@
-# 项目演进与任务依赖 · Project history
+# P0 · 最高优先级 / Top priorities
+
+三项并列，立即开放认领。论坛调查按来源键把设计线索交给 M01。 / All three can start now. Link forum evidence to M01 by source ID.
+
+- [L02 · Cloudy Nights 中国制造史线索 | Trace Chinese manufacturing on Cloudy Nights](tasks/L02.md)
+- [L07 · 牧夫等中文社区早期记录 | Recover early Chinese astronomy forum evidence](tasks/L07.md)
+- [M01 · 中国望远镜制造业如何获得自主设计能力？ | How did Chinese telescope makers acquire design capabilities?](tasks/M01.md)
+
+## 项目演进与任务依赖 · Project history
 
 按交付物依赖排序。12 月 12–13 日为整理窗口，无法确认各文件生成时刻。
 
