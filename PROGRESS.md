@@ -1,5 +1,9 @@
 # 续作记录 · Progress
 
+2026-12-13 · [Agent 协作规范试行 / Agent participation pilot](docs/agent-guidelines/README.md)
+
+已建立分级试做、研究声明与独立复核流程。评分待真实案例校准，尚未据此认证任何模型。 / Rubric, disclosure and review process added. Calibration pending. No model certified.
+
 2026-12-13 · [成果总目录 / Research catalog](docs/library.md)
 
 已整合研究分支，19 章可按篇阅读。149 条审校记录含结语和附录，仍未逐项核实写回。第三稿未启动。 / Research materials are integrated. The 19 chapters are readable by part. Review notes include appendices and closing pages. Adoption remains unverified.
