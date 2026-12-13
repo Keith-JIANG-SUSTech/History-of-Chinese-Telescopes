@@ -1,0 +1,7 @@
+*.zip
+*.pdf
+*.docx
+.env*
+__pycache__/
+archive/
+private/
