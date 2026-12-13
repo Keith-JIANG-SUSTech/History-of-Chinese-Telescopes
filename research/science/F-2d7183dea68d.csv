@@ -1,0 +1,9 @@
+牌号,厂商,nd,Vd,nF−nC,PgF,目录/温度条件,均匀性,证据,URL
+S-FPL51,OHARA,1.497,81.54,0.006095,约0.538（按目录五位折射率估）,目录；炉次未知,,A,https://oharacorp.com/glass/s-fpl51/
+S-FPL53,OHARA,1.43875,94.93,0.004622,0.534,24-01；α14.5ppm/K（−30~70°C）,,A,https://oharacorp.com/wp-content/uploads/datasheets/esfpl53.pdf
+S-FPL55,OHARA,1.43875,94.66,0.004635,0.534,25-04；α14.1ppm/K（−30~70°C）,,A,https://oharacorp.com/wp-content/uploads/2025/04/esfpl55.pdf
+FCD1,HOYA,1.49699728,81.6072,0.00609012,0.538811,HOYA Zemax 2017目录公开转录，293 K色散式,,B/M（公开目录转录或论文拟合；非炉次）,https://refractiveindex.info/?shelf=specs&book=HOYA-optical&page=FCD1
+FCD100,HOYA,1.4370006,95.099,0.00459522,0.533578,HOYA Zemax 2017目录公开转录，293 K色散式,,B/M（公开目录转录或论文拟合；非炉次）,https://refractiveindex.info/?shelf=specs&book=HOYA-optical&page=FCD100
+H-FK61,CDGM,1.497,81.61,0.00609,,在线目录,,A,https://www.cdgmgd.com/database/toWebDatabase.htm?k=Products_Data&url=database
+OK-4,LZOS,1.44734,92.0453,0.00486,0.534979,LZOS目录第三方转录，谱线取表中近似波长；精度限五位,,B/M（公开目录转录或论文拟合；非炉次）,https://www.acuitik.com/en/materials/ok4lzos.html
+CaF2,萤石晶体,1.43384932,94.9944,0.0045671,0.538621,Malitson 1963 Sellmeier拟合，24°C,,B/M（公开目录转录或论文拟合；非炉次）,https://refractiveindex.info/?shelf=main&book=CaF2&page=Malitson
