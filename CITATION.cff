@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+message: "Please cite the record ID and revision."
+title: "中国望远镜往事 · History of Chinese Telescopes"
+authors:
+  - name: "Chinese Telescope History contributors"
+repository-code: https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes
