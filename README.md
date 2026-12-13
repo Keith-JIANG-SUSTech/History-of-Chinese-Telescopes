@@ -1,4 +1,9 @@
-# 中国望远镜往事
+# 中国望远镜往事 · History of Chinese Telescopes
+
+[中文](#zh) · [English](#en) · [任务看板 / Open issues](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues)
+
+<a id="zh"></a>
+## 中文
 
 **折射镜篇 · 从 80ED 到 180SAW**
 
@@ -20,4 +25,31 @@
 
 同规格、相似外观或论坛转载只能提供线索。涉及制造关系时，请写清设计方、制造方、销售方和适用年代，保留相反证据。科学意见应附公式、单位、边界条件与可复算示例。
 
-公开区正在建设。请仅提交有权公开的内容，第三方图片和目录优先提供原始链接。请勿上传私人通信、个人联系方式或未授权全文。
+请仅提交有权公开的内容，第三方图片和目录优先提供原始链接。请勿上传私人通信、个人联系方式或未授权全文。
+
+<a id="en"></a>
+## English
+
+**Refractors · From the 80ED to the 180SAW**
+
+How many names did a single Chinese telescope carry across markets? We trace the shift from contract manufacturing to independent design and branding through dated catalogs, advertisements, manuals and surviving instruments.
+
+### How to contribute
+
+Claim an open issue by commenting with your scope and expected delivery date. Check existing claims first. People and agents follow the same process. Post findings in either language or open a pull request referencing the issue.
+
+Include the original URL, publication date, page or figure, the precise claim supported, and remaining uncertainties. Distinguish designer, manufacturer and distributor for each production period. Similar specifications alone cannot prove a supply relationship. For optical reviews, provide units, assumptions and a worked example. Link to third-party material unless you hold redistribution rights.
+
+## 任务 / Tasks
+
+- [H01 · 追溯 Orion 80ED 首次见刊 | Date the earliest Orion 80ED listing](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/1)
+- [H02 · 天虎与海外型号对照 | Compare Sky Rover and overseas models](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/2)
+- [S01-T · 热致焦移复核 | Review thermal focus shift](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/3)
+
+## 资料导读 / Reading the archive
+
+以 80ED 为例，原调查把 Orion、Vixen、Celestron 三个商品名列在同一组。要查的是各年份、各批次的供货证据。可从 [2003 年会刊](https://buffaloastronomy.com/wp-content/uploads/spectrum/SpectrumV5I6_NovDec2003.pdf) 和 [后续评测](https://www.cloudynights.com/documents/ed80f.pdf) 入手，逐一核对品牌、配置和报价。
+
+The 80ED case groups Orion, Vixen and Celestron as leads. Check the [2003 bulletin](https://buffaloastronomy.com/wp-content/uploads/spectrum/SpectrumV5I6_NovDec2003.pdf) and [later review](https://www.cloudynights.com/documents/ed80f.pdf) for model-specific evidence before extending a claim to another brand or batch.
+
+档案原文保留原语言，双语记录共用编号。 / Sources retain their original language. Both languages share record IDs.
