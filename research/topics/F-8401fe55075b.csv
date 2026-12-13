@@ -1,0 +1,12 @@
+口径档mm,ID,型号,序列号,作者,日期,方法,结果,来源ID,位置,限制,URL
+60–80,D72-01,AT72EDII,,dec12252 / Maciek_Cz,2023-04-06,绿光DPAC+AOS,同一原图初估0.95，纳入边缘与环带后约0.88；模型估计边缘宽2–2.5 mm,D19,#1及软件作者当日回复,原帖正文；图未独立重算,https://www.cloudynights.com/forums/topic/870904-getting-my-feet-wet-with-dpac-testing-and-aos-analysis/
+90–102,D100-02,Orion 100ED F9,,Jeff B,2022-09-02,DPAC及星测,清除镜间凝结、校准调焦管后，作者评价球差及RGB合焦优秀；轻微中心环带,D20,#1、#3,原帖正文；二手样品,https://www.cloudynights.com/forums/topic/839507-dpac-test-orion-100ed-doublet/
+110–125,D110-01,AP 110GTX,027,Jeff B,2023-06-15,DPAC及室内星测,轴向色差较小；红蓝少量球差色差；绿光边缘与中心区轻微偏差,D21,#9及首帖,原帖检索正文；非独立定量,https://www.cloudynights.com/forums/topic/879888-dpac-indoor-star-test-and-visual-evaluations-ap-110gtx-sn-027/
+110–125,D110-02,AP 110GTX,013,Jeff B,2023-12-04,DPAC及星测,原主Paul；作者称绿黄校正最佳，红蓝也好,D22,#1及正文,原帖检索正文；序列号明确,https://www.cloudynights.com/forums/topic/902175-dpac-test-and-star-test-ap-110gtx-second-sample/
+130–140,D130-03,Agema SD130 F8,,Scott in NC,2024-11-09,DPAC,蓝光略过校正，微小中心峰和边区；焦内图表面结构有争议,D23,首帖及同日续帖,原帖检索正文；测试日期11月8日与发帖9日分开,https://www.cloudynights.com/forums/topic/943784-dpac-of-an-agema-sd-130/
+150–160,D150-03,SW150ED,,Jeff B,2023-05-05,DPAC及轴线检查,作者评绿光球差校正优秀；原目镜接口夹持不同导致激光偏心约3–4 mm,D24,#1、#3及后续,口径150；目录标F7，产品实际焦比以原厂为准,https://www.cloudynights.com/forums/topic/874851-dpac-test-sw150ed/
+150–160,D150-04,SW150ED,,Jeff B,2023-05-14,DPAC及星测/重新装配,第二件实物；镜座与筒螺纹错扣；重新安装后像散消失，热平衡后彗差减弱,D25,#1,原帖正文；旧镜且装配来源不明,https://www.cloudynights.com/forums/topic/875910-dpac-test-sw150ed-sample-no2/
+180–206,D185-04,CFF185 F6.8,009,Jeff B,2023-12-08,133 LPI DPAC、星测,白光轻微过校正，边区缓变、少量色差与球差色差；移开遮光罩促进热平衡,D26,#1、#3,原帖正文；无测温时间序列,https://www.cloudynights.com/forums/topic/902635-dpac-and-star-test-cff-185-f68/
+180–206,D185-05,Askar185 F7,,Joe G / peleuba,2024-01-30/31,DPAC原帖及评论,peleuba称Joe样品过校正；非p18其他样品，不能混并,D29,#59、#64,原帖检索正文；评论估计非干涉量值,https://www.cloudynights.com/forums/topic/908975-askar-185mm-f7-first-impression-including-dpac-results/page/3/
+90–102,D102-TSA,TSA102,08xxx,AiryLab FJ,2015-11-18,HASO双程,635/543/473 nm最佳焦点Strehl 0.947/0.972/0.972,D53,"p1,5,6,9,12",p12波前图核读；p6/9仅文字；非固定焦面,https://airylab.com/contenu/mesures/astro/rapport%202015-47001a.pdf
+150–160,D155-01,SkyRover155 APO PRO,31958612,amoy转贴fgor及厂方报告,2026-04-17（发帖）,ZYGO/AtmosFringe报告,三图已核读；见03d,D27,第11帖,厂方未标波长；同一序列号不重复计数,https://www.cloudynights.com/forums/topic/997420-stellarvue-ownersany-hard-data-in-green/?comment=14636524&do=findComment

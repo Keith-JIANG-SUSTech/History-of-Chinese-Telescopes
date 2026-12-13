@@ -1,5 +1,9 @@
 # 续作记录 · Progress
 
+2026-12-13 · [成果总目录 / Research catalog](docs/library.md)
+
+已整合研究分支，19 章可按篇阅读。149 条审校记录含结语和附录，仍未逐项核实写回。第三稿未启动。 / Research materials are integrated. The 19 chapters are readable by part. Review notes include appendices and closing pages. Adoption remains unverified.
+
 2026-12-13 · [折射镜篇优先 / Refractors first](ROADMAP.md#scope)
 
 已明确暂缓事项、第三稿启动条件与[单项研究模板](CONTRIBUTING.md)。下一步用一项 P0 调查验证模板，待独立复核。第三稿尚未启动。

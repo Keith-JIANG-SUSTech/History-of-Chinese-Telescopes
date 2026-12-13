@@ -1,0 +1,84 @@
+键,原键,作者,文献,日期,定位,网址,证据类型,使用边界
+B101,B/R87,oatmeal,M51，37.5小时的LRHaGB合成,2026-05-22,Cloudy Nights 首帖第1至3段,https://www.cloudynights.com/forums/topic/1001011-m51-375-hours-lrhagb-first-light-with-sky-rover-155-gps/,拍摄者自述,重核检索全文。Zeus仅见简称，年份据论坛上下文。非单镜全部曝光
+B102,B/N16,Player One Astronomy,Zeus 455M Pro,未署期,Specifications，IMX455,https://player-one-astronomy.com/product/zeus-455m-pro-imx455-usb3-0-mono-cooled-camera/,厂商参数,3.76微米作示例，未核实拍相机版本
+B103,B/N17,ZWO,ASI294MM,未署期,Bin 2有效像素、像元,https://www.zwoastro.com/product/asi294mm-mc/,厂商参数,仅取4.63微米模式
+B104,B/视场与采样_替换第56页.csv,编者,构图、角采样与像高复算,2026-12-13,第18章推导及图64复算表；第2节倾斜例,,编辑计算,16组名义焦距独立复算。无畸变、近轴采样，照度和倾斜为设例
+B105,原页59/旧图67,原稿编者,月面原焦角尺度,未署期,旧图67及本篇重算表,,编辑计算,取0.5度、1200/1240/1260毫米，不作批次判断
+B106,B/N34,Sky-Watcher,Esprit 150ED 英文说明书 V2,未署期,印刷页8、11、13—15，尤其第15页双星号注释,https://astronomics.com/cdn/shop/files/Esprit_150ED_manual_V2.pdf?v=18080916501684107484,原厂手册,重核原PDF。末片100毫米与出口面98毫米基准不混，旧版专用
+B107,B/N46,Sky-Watcher,Esprit 150EDX,未署期,产品说明与规格,https://www.skywatcher.com/product/esprit-150edx/,厂商参数,重核现行页。旧款附件间距不移用
+B108,B/N35,William Optics,Cat 51 WIFD,未署期,Back Spacing Range on Petzval Systems,https://support.williamoptics.com/products/cat-51-wifd,厂商说明,重核原页。55±3毫米为减少伸出和漏光的建议
+B109,B/N12,嘉兴锐星,FRA400C 专用0.7倍减焦镜,未署期,参数表 Back Focus 与 Focal Length,https://www.sharpstar-optics.com/Products_1/FRA400C_Reducer.html,厂商参数,重核原页。自M48外螺纹根部量起
+B110,B/R79,tiantian99；天虎转载,焦平面调节经验,2015-02-03,尼康机身、接环与四角试拍段,https://www.sky-rover.com/shownew.asp?hqId=787,玩家转载,同一经历不另计证人，后文诊断为编辑归纳
+B111,B/N53,老在瞧、成都巽风,6D 暗边与环纹讨论,2019-03-17至18,牧夫首帖与回帖,https://bbs.imufu.cn/thread-781177-1-1.html,玩家记录,无换机终检，仅说明变量控制
+B112,B/P141,APM,APM Apo-Astrograph 库存及配置,2019,卖方首帖SST项，详第8章,https://www.cloudynights.com/forums/topic/673732-apm-apo-astrograph-4inch-f6-to-6-inch-f6-in-stock/,经销商说明,仅为该批销售配置
+B113,B/N10,嘉兴锐星,61EDPH III,未署期,光学参数、平场减焦选件,https://www.sharpstar-optics.com/Products_1/72.html,厂商参数,第三代产品
+B114,B/N11,嘉兴锐星,Askar FRA400C,未署期,规格表与五片镜组示意,https://www.sharpstar-optics.com/Products_1/FRA400C.html,厂商参数,重核原页。区分FRA400
+B115,B/N14,嘉兴锐星,Askar SQA130,未署期,Focal length、Format specifications,https://www.sharpstar-optics.com/Products_1/SQA130.html,厂商参数,重核624毫米标称值，55毫米为厂标
+B116,B/N36,Sightron Japan，Creators Station转载,61EDPH II 日本开售消息,2020-08,8月7日开售段,https://www.creators-station.jp/news/20200820-7,销售公告转载,只及日本市场
+B117,B/N38,AstroPhotoKD,TS 61EDPH II Review,2021-03起，后续更新,October 2021、Got new Lens Cel两段,https://sites.google.com/view/kdierick-astrophoto/equipment/ts-61edph-ii-review,用户返修记录,重核原文。联系保修与半年后取回分开，TS牌
+B118,B/N37,Astro Gear Today,Review of the Sharpstar 61mm EDPH II,2022-06-01,替换物镜测试段,https://www.cloudynights.com/articles/astro-gear-today/reviews/telescopes1701492819/big-performance-in-a-small-package-review-of-the-sharpstar-61mm-edph-ii-r4558/?tab=comments,评测,原档索引，个案不推批次
+B119,B/N39,Sharpstar,New Release Sharpstar 61EDPH III,2023,Cloudy Nights 厂商首帖,https://www.cloudynights.com/forums/topic/871050-new-releasesharpstar-61edphiii/,发布,不证明针对具体用户反馈
+B120,B/N13,嘉兴锐星,Askar SQA130 is officially released,2025-11-21,新闻栏2025年11月21日条目,https://www.sharpstar-optics.com/news/p-6-6.html,厂商新闻,重核新闻索引，不作首单
+B121,B/N40,Trevor Jones,Askar SQA130 Review,2026-06-29,Lion Nebula、55mm Image Circle,https://astrobackyard.com/askar-sqa130-review/,评测,重核原页。带推广链接，APS-C、经处理
+B122,B/N41,Damon Scotting,Askar SQA130 review,2026-04-30，09-24更新,实测及问答第2项,https://thetelescopeman.com/reviews/askar-sqa130/,评测,重核80帧解算618.6毫米，未实测中画幅四角
+B123,T02/S05；A/R45,天虎账号／昆明裕众,天虎SKY ROVER产品目录,2010-05-16,牧夫首帖，旗云、天文望远镜和配件栏,https://bbs.imufu.cn/thread-134782-1-1.html,内销目录,同A/R45及A/N58，按稳定原帖入口，不证首销
+B124,T02/S03,GeorgeDuke,New Orion refractor,2008-11-02,Cloudy Nights 第11帖,https://www.cloudynights.com/forums/topic/192325-new-orion-refractor/,同期链接,旧页原件未见
+B125,T02/S04,6642，署名Pascal,Achro Refractor,2008-11-14,署名段102mm F-11链接,https://www.cloudynights.com/forums/topic/193953-achro-refractor/,同期链接,只证普通消色差目录路径，不推制造关系
+B126,C/C-N73,天虎,80 APO 2016款,2016款，刊期未明,ProdNum 143,https://www.sky-rover.com/showproject.asp?ProdNum=143,厂页索引,不作首发
+B127,T02/S06,bafometo,90度版裕众100ED,2015-07-20,牧夫首帖订货、感谢信和套餐段,https://bbs.imufu.cn/thread-364265-1-1.html,买家自述,7月16日见消息、19日自提
+B128,T02/S07,牧夫网友,100ED续页,2015-07-20,第2页45度讨论,https://bbs.imufu.cn/thread-364265-2-1.html,讨论,仅证讨论
+B129,T02/S12,itelescope,晒出你的目视器材,2015-11-17,首帖APM 45°,https://bbs.imufu.cn/thread-369582-1-1.html,玩家归属意见,不能升级为供货证明
+B130,T02/S08,luoxinalbert,100 SD APO体验版,2019-04-16,首帖,https://bbs.imufu.cn/thread-782213-1-1.html,体验,不作交付
+B131,A/N06,天虎,产品系列调整说明,2016-06-22,首段与四档文字,https://www.sky-rover.com/shownew.asp?hqId=793,厂方分类,重核索引正文。同B/R90，不跨厂套用
+B132,B/R85,苏州振旺光电、天虎,天荒坪开光,2016-08-04,牧夫首帖及15:31、17:58回复,https://bbs.imufu.cn/thread-379932-1-1.html,双方记录,回复间隔非维修时长，未见复测
+B133,B/N01,Hou Yi,初代70SA介绍,2014-06-19,型号及结构段,https://www.astrocn.com/beta/1769.html,同期介绍,五片早期款
+B134,B/N22,天虎,70SA II发售,2016-09-28,首帖、参数表,https://bbs.imufu.cn/thread-382222-1-1.html,厂方发售,定价与优惠分列
+B135,B/N49,天虎,70SA V4发布,2021-01-10，01-18编辑,首帖及补充,https://bbs.imufu.cn/thread-800699-1-1.html,厂方发布,1月15日为上市预告，出厂承诺限版本
+B136,B/N03,Sky Rover Optics,70SA V4,2023款，刊期未核,修订说明与规格,https://skyroveroptics.com/products/70mm-f-5-super-astrograph-v4-telescope,厂商说明,不回填初代
+B137,A/N09,天虎,155 APO PRO发布,2020-09-18,牧夫首帖,https://bbs.imufu.cn/thread-798939-1-1.html,发布,不证交货
+B138,L19/补138,Sky Rover Optics,155mm F/8 GPS Telescope,2026-12-13查阅,英文商品标题与General Purpose Stone Series首段,https://skyroveroptics.com/products/155mm-f-8-gps-telescope,商品页,重核同页GPS与APO PRO两名，未定改名日期、历版处方
+B139,L19/补139,Sky Rover Optics,Field Flattener,2026-12-13查阅,分类页四款1×平场镜,https://skyroveroptics.com/collections/field-flattener,目录,仅标题，不推接口互通
+B140,L19/补140,Sky Rover Optics,Reducer Flattener,2026-12-13查阅,分类页四款0.8×减焦镜,https://skyroveroptics.com/collections/reducer-flattener,目录,税运另计，259美元为MA附件
+B141,A/P51,peterjcb,国产品牌（7个）APO的镜子型号统计及价格,2022-07-22,首帖裕众栏,https://bbs.imufu.cn/thread-815103-1-1.html,玩家报价,运费未知，非成交
+B142,L19/补142,Sky Rover Optics,102mm F/7 GPA,厂方回溯2022,102GPA说明首段,https://skyroveroptics.com/products/102mm-f-7-gpa-telescope,厂方回顾,不作2022年同期名称证据
+B143,L19/补143,Sky Rover Optics,102mm F/7 GPS,厂方回溯2023,首段光学设计及法兰,https://skyroveroptics.com/products/102-mm-f-7-gps-telescope,厂方回顾,不作改名日期
+B144,L19/补144,Sky Rover Optics,102 GPA Planetary,2026-12-13查阅,Specifications,https://skyroveroptics.com/products/102-gpa-planetary-telescope,厂商参数,1122毫米为焦距
+B145,A/N32,天虎,130 GPS F7,v2023,ProdNum 315升级说明,https://www.sky-rover.com/showproject.asp?ProdNum=315,厂方说明,版本标记，中文页也用130APO PRO字样
+B146,B/N29,天虎,130SA工程样机预告,2023-11-10,首帖及2024-04回复,https://bbs.imufu.cn/thread-819834-1-1.html,预告,定价未决
+B147,B/N30,Sky Rover Optics,第六届长三角星空大会展报,2024-11-07,展品清单与A Night of Exceptional Stargazing,https://skyroveroptics.com/blogs/blog/a-date-under-the-stars-the-6th-star-party-of-yangtze-river-delta-successfully-concludes,厂方展报,重核原页，11月1至3日展出非交付
+B148,L19/补148,Sky Rover Optics,106MA Multipurpose Astrograph,2026-12-13查阅,Model选项、Multipurpose Astrograph、规格与安装图,https://skyroveroptics.com/products/106ma-multipurpose-astrograph-telescope,厂商参数,主镜显示1799美元，非实际成交；可选减焦
+B149,B/N44,Sky Rover Optics,130 SAP F/5,2026-12-13查阅,商品说明第2段,https://skyroveroptics.com/products/130-sap-f-5-medium-format-specialist-astrograph-petzval-telescope,厂商参数,重核五片，不能与工程机直接等同
+B150,B/N06,Sky Rover Optics,110 SAW F/4.8,2026-12-13查阅,Specialist Astrograph Widefield Telescope及注意事项,https://skyroveroptics.com/products/110-saw-f-4-8-specialist-astrograph-widefield-telescope,厂商参数,重核七片、两群共同校正，配对准直
+B151,B/N07,Sky Rover Optics,68 SAW F/3.9,未署期,前后群使用限制,https://skyroveroptics.com/products/68-saw-f-3-9-specialist-astrograph-widefield-telescope,厂商参数,禁拆分，不推全部SAW
+B152,L19/补152,光年追寻者，Sky Rover刊载,First Impressions of the SKY ROVER 108SAP,2026-06-05,Introduction及第2至4节,https://skyroveroptics.com/blogs/blog/first-impressions-of-the-sky-rover-108sap,厂商组织的试用,APS-C，电脑故障，主要为300秒单帧；非中画幅验收
+B153,L19/补153,Sky Rover Optics,108SAP,2026-12-13查阅,产品说明与像圈,https://skyroveroptics.com/products/108sap-f-4-8-medium-format-specialist-astrograph-petzval-telescope,厂商参数,55毫米为厂标
+B154,L19/补154,Sky Rover Optics,MA,2026-12-13查阅,4款列表含变体起价,https://skyroveroptics.com/collections/ma,目录,不将附件起价当作主镜
+B155,L19/补155,Sky Rover Optics,SAP,2026-12-13查阅,5款列表及画幅,https://skyroveroptics.com/collections/sap,目录,不作发布时间
+B156,L19/补156,Sky Rover Optics,SA,2026-12-13查阅,60、70两款,https://skyroveroptics.com/collections/sa,目录,市场限英文网页
+B157,L19/补157,Sky Rover Optics,SAW,2026-12-13查阅,2款列表,https://skyroveroptics.com/collections/saw,目录,仅见68、110，不能反推其他市场销售状态
+B158,L19/补158,Sky Rover Optics,Constellation Binoculars,2026-12-13查阅,2款列表,https://skyroveroptics.com/collections/constellation-binoculars,目录,列示非现货
+B159,L19/补159,Sky Rover Optics,Giant Binoculars,2026-12-13查阅,14个商品项,https://skyroveroptics.com/collections/giant-binoculars,目录,含多变体，不等于14种独立光学设计
+B160,B/Px12,Sky Rover Optics,Coming soon! Sky Rover 180APO PRO Telescope,2023-12-15,物镜及0.8倍专用减焦镜段,https://skyroveroptics.com/blogs/blog/coming-soon-sky-rover-180apo-pro-astronomical-telescope,厂方公告,重核索引；1008毫米为计算
+B161,B/B09,天虎,180SAW预告原图,图上无发布日期,05_T07/原包恢复/T07-F0083_180SAW.webp全图,,预告海报,首发网址待核，非发布或交付证明
+B162,B/R37,Sky Rover Optics、论坛提问者,Sky Rover 180SAW Announced,2026-07-07至09,首帖及厂方7月9日第25帖,https://www.cloudynights.com/forums/topic/1004573-sky-rover-180saw-announced/,厂方论坛答疑,重核搬运、安装与手柄用途，未证量产
+B163,B/N52,Sky Rover Optics、BlueWolfMoon,Sky Rover 180SAW Announced 第2页,2026-07-10,第35帖及同日关于两群的答复，第38帖引文,https://www.cloudynights.com/forums/topic/1004573-sky-rover-180saw-announced/page/2/,厂方论坛答疑,原档记34，当前索引见36，按作者与日期定位。价格、排产当日未定
+B164,B/原稿3,Lawrence Carlino,The Spectrum,2003年11至12月,Buffalo Astronomical Association，第1页,https://buffaloastronomy.com/wp-content/uploads/spectrum/SpectrumV5I6_NovDec2003.pdf,购置自述,429美元镜筒，另计运费和附件
+B165,L19/补165,Sky Rover Optics,APO (EDT),2026-12-13查阅,115 APO,https://skyroveroptics.com/collections/apoedt,目录,不作停产判断
+B166,L19/补166,Sky Rover Optics,GPA,2026-12-13查阅,7个商品项,https://skyroveroptics.com/collections/gpa,目录,102双规格
+B167,L19/补167,Sky Rover Optics,GPS,2026-12-13查阅,6个商品项,https://skyroveroptics.com/collections/gps,目录,155标缺货不作停产
+B168,B/N23,天虎,70SA V3预览,2017-12-12,首帖,https://bbs.imufu.cn/thread-698873-1-1.html,预览,非发售
+B169,B/N47,天虎,70SA V3发售,2018-01-03,首帖及参数图、次日回复,https://bbs.imufu.cn/thread-765380-1-1.html,发布,售罄为厂方说法
+B170,B/N28,天虎,早期70SA法兰答复,2014-07-26至27,牧夫回帖,https://bbs.imufu.cn/thread-296790-1-1.html,厂方回复,非全部用户已补装
+B171,B/N09,AstroBin用户,Sky Rover 50 SAW Review,2026-02,主帖索引,https://app.astrobin.com/forum/topic/217507/sky-rover-50-saw-review,玩家资料,单列，不计入英文官网两款
+B172,B/N31,天虎,50SA,未署期,ProdNum 338,https://www.sky-rover.com/showproject.asp?ProdNum=338,厂页索引,不混50SAW
+B173,B/N50,天虎,90SAP,未署期,ProdNum 332,https://www.sky-rover.com/showproject.asp?ProdNum=332,厂方参数,五片五组，非实测
+B174,B/N51,天虎,110SAW,未署期,ProdNum 329,https://www.sky-rover.com/showproject.asp?ProdNum=329,厂方参数,七片七组两群
+B175,B/N42,Cloudy Nights,Refractors 板块,2026-09-17索引,180SAW主题,https://www.cloudynights.com/forums/forum/67-refractors/page/3/,目录线索,未得末帖正文，不推断交付
+B176,T02/S01,Ed Zarenski,Oberwerk Ultra 15×70,2006-10-15,PDF第1页,https://www.cloudynights.com/documents/OberwerkULTRA1570.pdf#page=1,外部评测,前史，仅证当时引用
+B177,T02/S02,chris charen,New Helios,2008-07-06,第3帖,https://www.cloudynights.com/forums/topic/175757-new-helios-105-x-70mm-binocular/,论坛讨论,BA8归属系玩家判断
+B178,C/C-N72,Cloudy Nights玩家,Astro-professional apo?,2009-03-10起,主题索引,https://www.cloudynights.com/forums/topic/210105-astro-professional-apo/,玩家归属意见,无原厂确认
+B179,E/E-S21,likeyes,裕众80 APO二手,2013-11-07,首帖编辑,https://bbs.imufu.cn/thread-280951-1-1.html,二手转让,未核成交额
+B180,A/N50,天虎,官方论坛专版目录,2021至2023,专版第2页各帖标题,https://bbs.imufu.cn/forum-152-2.html,论坛索引,版本名不推交货
+B181,A/N33,天虎,155 GPS F8,未署期,ProdNum 314,https://www.sky-rover.com/showproject.asp?ProdNum=314,厂页,与英文厂页互见
+B182,A/N49,天虎,102 GPA Planetary F11,未署期,ProdNum 333,https://www.sky-rover.com/showproject.asp?ProdNum=333,厂页,不作改名时点
+B183,B/R89,William Optics，WO Team,Pleiades 181,2026-08-20更新,规格表与零件说明第4项,https://support.williamoptics.com/products/pleiades-181,原厂支持文档,复核七片、998毫米、55毫米，调焦座分别写4.1和3.7英寸，未确认版次。

@@ -1,0 +1,9 @@
+ID,设备,作者日期,条件,原记录,换算/校核,证据限制,URL
+TH1,Borg125SD+FeatherTouch/QuickSync,airscottdenning 2019-06-18 #1,488mm；铝管探头；20组，跨25°C以上,R²近99%，约1mm以上总变化，步进约1.2µm,仅作约几十µm/K尺度；非准确斜率,单机；作者原始逐点数据未取,https://www.cloudynights.com/forums/topic/665283-deep-dive-temperature-compensation-for-focusing/
+TH2,Borg125SD+Optec TCF-Si 3英寸,airscottdenning 2019-06-18 #1,1050mm、67点、跨30°C以上,R²>0.95；65/67落入作者CFZ,65/67=97.01%,作者CFZ定义特定；不可推大口径冷却时间,https://www.cloudynights.com/forums/topic/665283-deep-dive-temperature-compensation-for-focusing/
+TH3,Stowaway及相似折射镜,Roland Christen 2023,20→0°C；测量与计算机模拟混述,铝管内移0.8mm；碳管1.2mm,40、60µm/K平均尺度,检索正文；未直接打开；非同件对照实测,https://ap-gto.groups.io/g/main/topic/maybe_off_topic_focus_and/100259990
+TH4,FC100DZ,Takahashi手册p22,官方使用建议,提前至少30分钟；每变3°C重新对焦,不作实测冷却时间,厂方建议，未给初始温差/稳定判据,https://takahashi-europe.com/assets/uploads/INSTRUCTION-MANUALS/FC-100DZ_instruction_manual_EN.pdf
+FT1,Feather Touch True 3 + Optec FTX,mfarrell 2021-04-06 #19,竖直；0lb；1µm分辨率指示表,0.04% / 4µm每mm（原帖）,0.000kg；按百分数复算0.4µm/mm；若按原帖µm值反算0.40%,两列差十倍；不得择一为真；非横向下垂,https://www.cloudynights.com/forums/topic/764960-focuser-position-drift-or-________/
+FT2,Feather Touch True 3 + Optec FTX,mfarrell 2021-04-06 #19,竖直；8lb；1µm分辨率指示表,0.27% / 27µm每mm（原帖）,3.629kg；按百分数复算2.7µm/mm；若按原帖µm值反算2.70%,两列差十倍；不得择一为真；非横向下垂,https://www.cloudynights.com/forums/topic/764960-focuser-position-drift-or-________/
+FT3,Feather Touch True 3 + Optec FTX,mfarrell 2021-04-06 #19,竖直；20lb；1µm分辨率指示表,0.78% / 78µm每mm（原帖）,9.072kg；按百分数复算7.8µm/mm；若按原帖µm值反算7.80%,两列差十倍；不得择一为真；非横向下垂,https://www.cloudynights.com/forums/topic/764960-focuser-position-drift-or-________/
+FT4,Tele Vue NP101is,sperho 2021-04-06 #14,5次往返约20000步；卡尺量间隙,14.57→14.95mm,累计差380µm,可能是微调轴摩擦滑移或丢步，未单独验证；非挠度,https://www.cloudynights.com/forums/topic/764960-focuser-position-drift-or-________/

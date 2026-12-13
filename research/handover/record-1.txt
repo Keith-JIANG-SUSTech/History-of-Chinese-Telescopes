@@ -1,0 +1,5 @@
+# 研究档案 · Internal research archive
+
+原件见 original.zip。解压后用其中的来源映射.csv 复原原路径关系。inventory/file_manifest.csv 的 Current Path 相对于 original.zip 根目录。file_id 同公开表，以完整 SHA-256 校验。原始来源容器、空目录和时间戳未完整保留。
+
+manuscript 为 PDF 文字检索层。插图、表格、公式、脚注及页眉须回原 PDF 查看。review 为审校记录，含第二稿原文。不要把本包推入公开仓库。

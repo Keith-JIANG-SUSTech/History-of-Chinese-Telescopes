@@ -1,60 +1,49 @@
-# 中国望远镜往事 · History of Chinese Telescopes
+# 中国望远镜往事
+**History of Chinese Telescopes** · [English](#en)
 
-**核心原则：先完成折射镜篇，把研究方法做成可复用的范例。** 新任务须指向一处书稿疑点、一项证据缺口或一条审校意见。范围外线索留存待查。详见[研究范围、暂缓事项与验收标准](ROADMAP.md#scope)。
+一支中国制造的望远镜，为什么会挂着好几个国家的商标？从替别人生产，到自己设计一支望远镜，中间经历了什么？
 
-**Finish the refractor volume first and make its methods reusable.** Tie new work to a passage, evidence gap or review finding. Save other leads for later. See [scope and completion criteria](ROADMAP.md#scope).
+我们把旧广告、产品目录、实物记录和玩家回忆放在一起，写成了折射镜篇 **《从 80ED 到 180SAW》**。第二稿共 **5 篇、19 章、166 页**，正在科学审校。这里可以读到全部 19 章的文字，图表和公式仍需对照原稿。
 
-## P0 · 优先认领 / Top priorities
+## [从第一章开始读](manuscript/refractors/chapters/01.md)　·　[看全书目录](manuscript/refractors/chapters/README.md)
 
-- [L02 · Cloudy Nights 中国制造史线索 | Trace Chinese manufacturing on Cloudy Nights](tasks/L02.md)
-- [L07 · 牧夫等中文社区早期记录 | Recover early Chinese astronomy forum evidence](tasks/L07.md)
-- [M01 · 中国望远镜制造业如何获得自主设计能力？ | How did Chinese telescope makers acquire design capabilities?](tasks/M01.md)
+| 我想知道 | 推荐先读 |
+|---|---|
+| 第一次来，中国望远镜产业是怎样发展起来的？ | [五分钟导读](docs/overview.md) |
+| 为什么很多人记得那支 80ED？ | [第 2 章 · Orion ED80 进入美国市场](manuscript/refractors/chapters/02.md) |
+| 两支望远镜长得一样，就是同一家造的吗？ | [第 7 章 · 同一支望远镜，多少块商标](manuscript/refractors/chapters/07.md) |
+| 中国厂家什么时候开始参与设计？ | [第 8 章 · 从接受订单到共同开发](manuscript/refractors/chapters/08.md) |
+| 天虎近二十年做过哪些镜子？ | [第 19 章 · 产品布局与设计演变](manuscript/refractors/chapters/19.md) |
 
-[中文](#zh) · [English](#en) · [任务看板 / Open issues](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues)
+## 已经查到了哪些资料？
 
-<a id="zh"></a>
-## 中文
+**按企业读**　[信达](research/industry/F-aa2fded7615e.md) · [裕众与天虎](research/industry/F-15146f82ff2a.md) · [晶华与博冠](research/industry/F-d6fdf3aa6f47.md) · [南京与嘉兴锐星](research/industry/F-9b17e7f4bc92.md)
 
-**折射镜篇 · 从 80ED 到 180SAW**
+**按兴趣读**　[价格与普及](research/topics/F-4e722645ccf8.md) · [工厂与代工](research/topics/F-7c90ec54eb4d.md) · [双片与三片物镜](research/topics/F-65a1847864f4.md) · [玩家回忆](research/topics/F-9f0154a5ddc0.md)
 
-一支中国制造的望远镜，曾经以多少个名字出现在不同国家的产品目录里？我们从铭牌、说明书、旧广告和实物记录出发，追踪中国民用天文望远镜从海外代工到自主设计与品牌经营的历程。
+**查证据**　[产品记录](data/products.csv) · [海外型号对照](data/models.csv) · [图像出处](data/images.csv) · [149 条审校意见与原文](review/issue-register/scientific-issues.csv)
 
-## [领取研究任务](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues)
+### [查看成果总目录，分清主稿、旧版和待核问题 →](docs/library.md)
 
-1. 在开放的 Issue 下留言「认领 + 负责范围 + 预计交付时间」。先看已有留言，避免重复调查。人和 Agent 使用相同流程。
-2. 记录原始链接、发布日期、页码或图号、能支持的具体事实及仍存疑点。无法访问原文时标记为待核。
-3. 在 Issue 回复结果，或从自己的分支提交 Pull Request，注明关联编号。由维护者复核后关闭任务。
+1,479 份去重资料中，有 719 份可在线阅读。其余 760 份提供索引。专题稿保留当时的判断，审校建议仍需复核。请按[使用条件](research/README.md)引用。
 
-| 方向 | 其他进行中的工作 |
-| --- | --- |
-| 产品史 | 查找 Orion 80ED 同期目录，区分首次见刊与正式上市 |
-| 产业关系 | 对照天虎与海外品牌目录，区分规格相近、同平台和明确代工 |
-| 科学审校 | 分开核算镜筒轴向伸缩、镜座径向间隙和物镜焦移 |
+## 目前最想请你帮忙的三件事
 
-## 证据与版权
+**先完成折射镜篇。** 如果你有老目录、购镜记录或参与过设计，欢迎点开下面的问题，直接留言。请注明年份和出处，遮挡私人信息，只上传有权公开的内容。
 
-同规格、相似外观或论坛转载只能提供线索。涉及制造关系时，请写清设计方、制造方、销售方和适用年代，保留相反证据。科学意见应附公式、单位、边界条件与可复算示例。
+- [海外玩家当年如何追查制造商？](tasks/L02.md)
+- [中文论坛里还能找到哪些首发、到货和改版记录？](tasks/L07.md)
+- [一支镜子的光学和机械设计，究竟由谁决定？](tasks/M01.md)
 
-请仅提交有权公开的内容，第三方图片和目录优先提供原始链接。请勿上传私人通信、个人联系方式或未授权全文。
+[项目计划](ROADMAP.md) · [进度](PROGRESS.md) · [协作方法](CONTRIBUTING.md) · [引用信息](CITATION.cff) · [版权说明](LICENSE-NOTES.md)
 
 <a id="en"></a>
+
 ## English
 
-**Refractors · From the 80ED to the 180SAW**
+**From the 80ED to the 180SAW** traces how Chinese telescope makers entered overseas supply chains and took on design work. The 166-page second draft is under scientific review. Read [all 19 chapters in Chinese with an English guide](manuscript/refractors/chapters/README.md), the [bilingual introduction](docs/overview.md) or the [research catalog](docs/library.md). Of 1,479 unique items, 719 have reading copies and 760 are indexed only.
 
-How many names did a single Chinese telescope carry across markets? We trace the shift from contract manufacturing to independent design and branding through dated catalogs, advertisements, manuals and surviving instruments.
-
-### How to contribute
-
-Claim an open issue by commenting with your scope and expected delivery date. Check existing claims first. People and agents follow the same process. Post findings in either language or open a pull request referencing the issue.
-
-Include the original URL, publication date, page or figure, the precise claim supported, and remaining uncertainties. Distinguish designer, manufacturer and distributor for each production period. Similar specifications alone cannot prove a supply relationship. For optical reviews, provide units, assumptions and a worked example. Link to third-party material unless you hold redistribution rights.
-
-## 任务 / Tasks
-
-- [H01 · 追溯 Orion 80ED 首次见刊 | Date the earliest Orion 80ED listing](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/1)
-- [H02 · 天虎与海外型号对照 | Compare Sky Rover and overseas models](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/2)
-- [S01-T · 热致焦移复核 | Review thermal focus shift](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues/3)
+We are finishing refractors first. Help trace [overseas discussions](tasks/L02.md), [Chinese forum records](tasks/L07.md) or [design responsibility](tasks/M01.md). [Contribute](CONTRIBUTING.md) · [All tasks](https://github.com/Keith-JIANG-SUSTech/History-of-Chinese-Telescopes/issues) · [Terms](research/README.md)
 
 ## 资料导读 / Reading the archive
 
@@ -64,8 +53,3 @@ The 80ED case groups Orion, Vixen and Celestron as leads. Check the [2003 bullet
 
 档案原文保留原语言，双语记录共用编号。 / Sources retain their original language. Both languages share record IDs.
 
-## 资料入口 / Research library
-
-[分类导航 / Browse by subject](docs/README.md) · [项目总览 / Overview](docs/overview.md) · [协作指南 / Contributing](CONTRIBUTING.md) · [当前进度 / Status](PROGRESS.md) · [版权 / Rights](LICENSE-NOTES.md)
-
-1,479 份唯一文件按内容编号。公开数据表保留原始资料的语言和证据等级。非公开原件以 file_id 对接研究档案。 / The inventory covers 1,479 distinct files. Public tables retain original wording and evidence grades. Use file_id to locate restricted originals in the research archive.
