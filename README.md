@@ -1,5 +1,9 @@
 # 中国望远镜往事 · History of Chinese Telescopes
 
+**核心原则：先完成折射镜篇，把研究方法做成可复用的范例。** 新任务须指向一处书稿疑点、一项证据缺口或一条审校意见。范围外线索留存待查。详见[研究范围、暂缓事项与验收标准](ROADMAP.md#scope)。
+
+**Finish the refractor volume first and make its methods reusable.** Tie new work to a passage, evidence gap or review finding. Save other leads for later. See [scope and completion criteria](ROADMAP.md#scope).
+
 ## P0 · 优先认领 / Top priorities
 
 - [L02 · Cloudy Nights 中国制造史线索 | Trace Chinese manufacturing on Cloudy Nights](tasks/L02.md)
