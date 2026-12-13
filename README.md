@@ -53,3 +53,9 @@ Include the original URL, publication date, page or figure, the precise claim su
 The 80ED case groups Orion, Vixen and Celestron as leads. Check the [2003 bulletin](https://buffaloastronomy.com/wp-content/uploads/spectrum/SpectrumV5I6_NovDec2003.pdf) and [later review](https://www.cloudynights.com/documents/ed80f.pdf) for model-specific evidence before extending a claim to another brand or batch.
 
 档案原文保留原语言，双语记录共用编号。 / Sources retain their original language. Both languages share record IDs.
+
+## 资料入口 / Research library
+
+[分类导航 / Browse by subject](docs/README.md) · [项目总览 / Overview](docs/overview.md) · [协作指南 / Contributing](CONTRIBUTING.md) · [当前进度 / Status](PROGRESS.md) · [版权 / Rights](LICENSE-NOTES.md)
+
+1,479 份唯一文件按内容编号。公开数据表保留原始资料的语言和证据等级。非公开原件以 file_id 对接研究档案。 / The inventory covers 1,479 distinct files. Public tables retain original wording and evidence grades. Use file_id to locate restricted originals in the research archive.
