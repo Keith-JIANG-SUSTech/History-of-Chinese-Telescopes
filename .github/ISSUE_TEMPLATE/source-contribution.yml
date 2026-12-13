@@ -1,0 +1,21 @@
+name: "来源 / Source"
+description: "原址、作者和页码 / URL, author and page"
+body:
+  - type: textarea
+    id: field0
+    attributes:
+      label: "原址、作者和页码 / URL, author and page"
+    validations:
+      required: true
+  - type: textarea
+    id: field1
+    attributes:
+      label: "来源或依据 / Sources or rationale"
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: "疑点和建议 / Limitations and proposal"
+    validations:
+      required: true
