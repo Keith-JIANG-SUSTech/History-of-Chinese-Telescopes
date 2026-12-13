@@ -1,0 +1,21 @@
+name: "型号补录 / Product information"
+description: "型号与配置 / Model and configuration"
+body:
+  - type: textarea
+    id: field0
+    attributes:
+      label: "型号与配置 / Model and configuration"
+    validations:
+      required: true
+  - type: textarea
+    id: field1
+    attributes:
+      label: "来源或依据 / Sources or rationale"
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: "疑点和建议 / Limitations and proposal"
+    validations:
+      required: true
