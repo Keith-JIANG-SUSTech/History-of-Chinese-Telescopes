@@ -1,5 +1,11 @@
 # 续作记录 · Progress
 
+2026-12-13 · [折射镜篇优先 / Refractors first](ROADMAP.md#scope)
+
+已明确暂缓事项、第三稿启动条件与[单项研究模板](CONTRIBUTING.md)。下一步用一项 P0 调查验证模板，待独立复核。第三稿尚未启动。
+
+Scope, draft criteria and the case template are documented. Pilot the template on one P0 case and seek independent replication. Draft three has not started.
+
 2026-12-13 · [P0 任务 / Priority assignments](ROADMAP.md)
 
 L02 海外论坛、L07 中文社区、M01 自主设计能力并列第一，开放认领。原 #1–3 继续跟进。 / Claim L02, L07 or M01 first. Issues #1–3 remain active.
