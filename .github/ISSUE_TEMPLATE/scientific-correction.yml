@@ -1,0 +1,21 @@
+name: "科学审校 / Science review"
+description: "原文、单位与复算 / Quote, units and calculation"
+body:
+  - type: textarea
+    id: field0
+    attributes:
+      label: "原文、单位与复算 / Quote, units and calculation"
+    validations:
+      required: true
+  - type: textarea
+    id: field1
+    attributes:
+      label: "来源或依据 / Sources or rationale"
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: "疑点和建议 / Limitations and proposal"
+    validations:
+      required: true
