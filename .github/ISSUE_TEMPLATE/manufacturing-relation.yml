@@ -1,0 +1,21 @@
+name: "制造关系 / Manufacturing link"
+description: "主体、工序与批次 / Parties, process and batch"
+body:
+  - type: textarea
+    id: field0
+    attributes:
+      label: "主体、工序与批次 / Parties, process and batch"
+    validations:
+      required: true
+  - type: textarea
+    id: field1
+    attributes:
+      label: "来源或依据 / Sources or rationale"
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: "疑点和建议 / Limitations and proposal"
+    validations:
+      required: true
