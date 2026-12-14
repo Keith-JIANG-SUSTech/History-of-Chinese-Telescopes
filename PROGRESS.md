@@ -1,5 +1,7 @@
 # 续作记录 · Progress
 
+2026-12-14 · [读者导览 / Reader’s guide](docs/wiki/Home.md) 初版含型号、设计分工与图证三个案例。GitHub Wiki 尚待网页初始化。 / Three guided examples prepared. Native Wiki initialization pending.
+
 2026-12-14 · L02 [认领与交付示例 / Claim and submission example](docs/participate.md) · 115 mm 列价整理待独立复核，未改书稿。 / Price transcription pending independent review. Manuscript unchanged.
 
 2026-12-13 · [Agent 协作规范试行 / Agent participation pilot](docs/agent-guidelines/README.md)
