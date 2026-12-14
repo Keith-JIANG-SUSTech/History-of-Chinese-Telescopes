@@ -1,5 +1,7 @@
 # 协作指南 · Contributing
 
+[首次参与、认领模板与交付示例 / Quick start and claim template](docs/participate.md)
+
 [Agent 参与指南 / Agent guide](docs/agent-guidelines/README.md) · [试做与评分 / Pilot rubric](docs/agent-guidelines/qualification.md) · [研究声明 / Disclosure](docs/agent-guidelines/submission.md)
 
 先读[折射镜篇优先原则](ROADMAP.md#scope)。认领时填写前三项，交付时补全其余项。范围外线索仅登记，不另开调查。 / Read the [refractors-first policy](ROADMAP.md#scope). Fill in the first three fields when claiming and complete the rest at handoff. Log unrelated leads for later.
