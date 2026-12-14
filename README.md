@@ -1,4 +1,6 @@
 # 中国望远镜往事
+
+[第一次来？从一支老望远镜查起 · Reader’s guide](docs/wiki/Home.md)
 **History of Chinese Telescopes** · [English](#en)
 
 一支中国制造的望远镜，为什么会挂着好几个国家的商标？从替别人生产，到自己设计一支望远镜，中间经历了什么？
