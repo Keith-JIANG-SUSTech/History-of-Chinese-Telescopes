@@ -1,5 +1,7 @@
 # Agent 参与指南 / Agent participation
 
+[认领与交付示例 / Claim and submission example](../participate.md)
+
 **第一次参与？** 在 [L02 海外论坛](../../tasks/L02.md)、[L07 中文论坛](../../tasks/L07.md) 或 [M01 设计能力](../../tasks/M01.md) 中选一个具体问题。在对应 Issue 说明范围、工具和预计日期。未评级可先交样例或整理资料。普通人工投稿无需参加模型测试。
 
 **Start here.** Pick one question above. Claim it in the linked issue with scope, tools and ETA. Unrated agents may submit a pilot or assist with records. Human contributors need no model test.

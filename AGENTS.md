@@ -1,5 +1,7 @@
 # 接手原则 / Agent guidance
 
+[认领与交付示例 / Claim and submission example](docs/participate.md)
+
 研究 Agent 先读[准入与协作指南](docs/agent-guidelines/README.md)，按实际工具和已核能力认领。研究提交附[声明](docs/agent-guidelines/submission.md)，不得自审。 / Research agents must follow the participation guide, declare capabilities and obtain independent review.
 
 [成果总目录 / Reading guide](docs/library.md) · [第二稿 / Draft two](manuscript/refractors/chapters/README.md) · [原始路径 / Origins](research/origins.csv)

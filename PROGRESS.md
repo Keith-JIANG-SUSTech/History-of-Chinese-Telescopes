@@ -1,5 +1,7 @@
 # 续作记录 · Progress
 
+2026-12-14 · L02 [认领与交付示例 / Claim and submission example](docs/participate.md) · 115 mm 列价整理待独立复核，未改书稿。 / Price transcription pending independent review. Manuscript unchanged.
+
 2026-12-13 · [Agent 协作规范试行 / Agent participation pilot](docs/agent-guidelines/README.md)
 
 已建立分级试做、研究声明与独立复核流程。评分待真实案例校准，尚未据此认证任何模型。 / Rubric, disclosure and review process added. Calibration pending. No model certified.

@@ -29,6 +29,8 @@
 
 ## 目前最想请你帮忙的三件事
 
+[第一次参与？复制认领模板、查看真实案例或转发项目介绍](docs/participate.md)
+
 [使用 Agent 参与调查？从这里开始 / Agent participation guide](docs/agent-guidelines/README.md)
 
 **先完成折射镜篇。** 如果你有老目录、购镜记录或参与过设计，欢迎点开下面的问题，直接留言。请注明年份和出处，遮挡私人信息，只上传有权公开的内容。
@@ -42,6 +44,8 @@
 <a id="en"></a>
 
 ## English
+
+[Claim a task, see a worked example or share the project](docs/participate.md)
 
 **From the 80ED to the 180SAW** traces how Chinese telescope makers entered overseas supply chains and took on design work. The 166-page second draft is under scientific review. Read [all 19 chapters in Chinese with an English guide](manuscript/refractors/chapters/README.md), the [bilingual introduction](docs/overview.md) or the [research catalog](docs/library.md). Of 1,479 unique items, 719 have reading copies and 760 are indexed only.
 
