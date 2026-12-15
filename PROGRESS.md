@@ -1,5 +1,7 @@
 # 续作记录 · Progress
 
+2026-12-15 · L07 [天虎 70SA（2014–2016）论坛事件时间线](research/cases/L07-70sa-2014-2016.md) · 已核对 10 个牧夫原帖及一份原帖价格附件，梳理公告、预定、交付、首批质量异议与二代开售；待独立复核，未改书稿。 / Public forum timeline for 70SA is pending independent review. No manuscript change.
+
 2026-12-14 · [读者导览 / Reader’s guide](docs/wiki/Home.md) 初版含型号、设计分工与图证三个案例。GitHub Wiki 尚待网页初始化。 / Three guided examples prepared. Native Wiki initialization pending.
 
 2026-12-14 · L02 [认领与交付示例 / Claim and submission example](docs/participate.md) · 115 mm 列价整理待独立复核，未改书稿。 / Price transcription pending independent review. Manuscript unchanged.
