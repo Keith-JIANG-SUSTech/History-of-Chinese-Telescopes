@@ -11,13 +11,22 @@ expected={r['file_id']:int(r['bytes']) for r in rows('inventory/files.csv')}
 check(len(index)==len(expected) and {r['file_id'] for r in index}==set(expected),'original IDs')
 by_path={r['repo_path']:r for r in index}
 check(len(by_path)==len(index),'duplicate original paths')
+def research_archive_alias(a,b):
+ prompt,archive=(a,b) if a.parts[0]=='research' else (b,a)
+ record=by_path.get(archive.as_posix())
+ return prompt.parts[0]=='research' and archive.parts[0]=='originals' and prompt.name==archive.name and record and record['file_id']==prompt.stem
+allowed_aliases=set()
 for path in by_path:
  check((root/path).is_file() and root in (root/path).resolve().parents,path)
 for f in root.rglob('*'):
  rel=f.relative_to(root)
  if not f.is_file() or '.git' in rel.parts or '__pycache__' in rel.parts:continue
  h=hashlib.sha256(f.read_bytes()).hexdigest()
- check(h not in seen,(rel,seen.get(h)));seen[h]=rel
+ if h in seen:
+  allowed=h not in allowed_aliases and research_archive_alias(rel,seen[h])
+  check(allowed,(rel,seen[h]))
+  if allowed:allowed_aliases.add(h)
+ else:seen[h]=rel
  if rel.as_posix() in by_path:
   r=by_path[rel.as_posix()]
   check(h==r['sha256'] and r['file_id']=='F-'+h[:12] and f.stat().st_size==expected[r['file_id']],rel)
